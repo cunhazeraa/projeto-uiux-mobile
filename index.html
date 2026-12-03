@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>GameOver Store - Biblioteca</title>
+    <link rel="stylesheet" href="style.css">
+    <!-- Fonte limpa similar à do protótipo -->
+    <link href="https://googleapis.com" rel="stylesheet">
+</head>
+<body>
+
+    <div class="mobile-container">
+        <!-- Cabeçalho -->
+        <header class="header">
+            <button class="menu-btn" aria-label="Abrir menu">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+
+            <div class="logo">
+                <span class="logo-game">GAME</span>
+                <span class="logo-over">OVER</span>
+                <span class="logo-store">STORE</span>
+            </div>
+        </header>
+
+        <!-- Título e Barra de Pesquisa -->
+        <section class="search-section">
+            <h1>Biblioteca</h1>
+            <div class="search-bar">
+                <input type="text" id="searchInput" placeholder="Buscar na biblioteca...">
+                <svg class="search-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5">
+                    <circle cx="11" cy="11" r="8"></circle>
+                    <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+                </svg>
+            </div>
+        </section>
+
+        <!-- Filtro de Ordenação -->
+        <section class="filter-section">
+            <label for="sortSelect">Ordenar por</label>
+            <select id="sortSelect" class="sort-dropdown">
+                <option value="recent">Recentes</option>
+                <option value="az">A - Z</option>
+                <option value="za">Z - A</option>
+            </select>
+        </section>
+
+        <!-- Grade de Jogos (Preenchida via JS) -->
+        <main class="games-grid" id="gamesGrid"></main>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
